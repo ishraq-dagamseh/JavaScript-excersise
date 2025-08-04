@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+</head>
+<body>
+    <section class="sec1">
+        <h2> 1. Swapping two numbers</h2>
+        <input type="text" id ="inp1", placeholder="Enter first num">
+        <input type="text" id ="inp2", placeholder="Enter second num">
+
+       <button onclick="swapNum()">Swap</button>
+    </section>
+
+    <section class="sec2">
+        <h2> 2. dividing ticket numbers into two sections</h2>
+        <input type="text" id ="ticket Number", placeholder="Enter your ticket Number">
+        <button onclick="EvenOdd()"> checker</button>
+        <div id="result"> Your section is : </div>
+
+    </section>   
+
+    <section class="sec3">
+        <h2>3. Finding factorial number</h2>
+        <input type="number" id ="yourNumber", placeholder="Enter yourNumber">
+        <button onclick="factNum()"> compute the factorial </button>
+        <div id="fact"> Your factorial is : </div>
+
+    </section>  
+
+    <section class="sec5">
+        <h2> 5. Maximum value</h2>
+        <input type="Number" id ="in1", placeholder="Enter first num">
+        <input type="Number" id ="in2", placeholder="Enter second num">
+        <input type="Number" id ="in3", placeholder="Enter third num">
+
+
+       <button onclick="largestNum()">Largest Number</button>
+        <div id="maxresult"> Maximum value is : </div>
+
+    </section>
+    
+     <section class="sec6">
+        <h2> 6. fibonaccial Sequence</h2>
+        <input type="Number" id ="length", placeholder="Enter length of sequence">
+    
+       <button onclick="fibonacciSequence()">fibonaccial Sequence</button>
+        <div id="msg"> fibonaccial Sequence is : </div>
+
+    </section>
+
+    <section class="sec6">
+        <h2> 7. Rewars By Compute Sum Of customer's ID digits</h2>
+        <input type="Number" id ="customerpurchaseID", placeholder="Enter Your ID">
+    
+       <button onclick="SumOfDigits()">SumOfDigits</button>
+        <div id="sum"> Your Reward is  : </div>
+
+    </section>
+
+    <section class="sec8">
+        <h2> 8. Check prime code</h2>
+        <input type="Number" id ="minValue", placeholder="Enter minimum value for your code">
+        <input type="Number" id ="maxValue", placeholder="Enter maximum value for your code">
+
+    
+       <button onclick="Isprime()">Isprime</button>
+        <div id="PrimReslut"> Generative code is  : </div>
+
+    </section>
+
+    <section class="sec9">
+        <h2> 9. Reverse String</h2>
+        <input type="text" id ="GuessTheWord", placeholder="Guess The Word">
+
+       <button onclick="ReverseString()">ReverseString</button>
+        <div id="Revmsg"> Reverse Word is:  </div>
+
+    </section>
+
+    <section class="sec11">
+        <h2> 11. Greatest Common Divisior</h2>
+        <input type="number" id ="xNum", placeholder="Give me first number">
+        <input type="number" id ="nNum", placeholder="Give me second number">
+
+
+       <button onclick=" GCD()"> GCD</button>
+        <div id="GCDD"> GCD is:  </div>
+
+    </section>
+    <section class="sec12">
+        <h2> 12. Finding perfect Number</h2>
+        <input type="number" id ="Fnum", placeholder="Give me number">
+
+
+       <button onclick=" FindPerfect()"> FindPerfect</button>
+        <div id="perf"> Your number is :  </div>
+
+    </section>
+
+    <section class="sec13">
+        <h2> 13. Finding LCM</h2>
+        <input type="number" id ="MNum", placeholder="Give me number">
+        <input type="number" id ="MMNum", placeholder="Give me number">
+
+       <button onclick=" LCM()"> ComputeLCM</button>
+        <div id="LCMresult"> LCMresult is :  </div>
+
+    </section>
+    <section class="sec14">
+        <h2> 14. Remove Duplicate Phone Number</h2>
+        <input type="text" id ="Phone" placeholder="Enter phone numbers separated by commas">
+
+       <button onclick=" checkDuplicate()"> checkDuplicate </button>
+       <p id="Dupresult"> show result </p>
+    </section>
+
+
+    <section class="sec15">
+        <h2> 15. Compute the price of items </h2>
+        <input type="text" id ="price1" placeholder="Enter price of item">
+
+       <button onclick="  SumOfItems()">  SumOfItems </button>
+       <p id="Plist"> show list </p>
+       <p id="PSum"> show sum </p>
+
+    </section>
+
+    <section class="sec16">
+        <h2> 16. Compute max number of daily steps </h2>
+        <input type="text" id ="Newsteps" placeholder="Enter your steps">
+
+       <button onclick="  MaxElement()">  MaxElement </button>
+       <p id="maxEl"> show MaxElement </p>
+
+    </section>
+    <section class="sec17">
+        <h2> 17. Compute minimum number of exposures </h2>
+        <input type="text" id ="Newexp" placeholder="Enter your monthly expenses.">
+
+       <button onclick="  MinElement()">  MinElement </button>
+       <p id="minEl"> show minElement </p>
+
+    </section>
+     <section class="sec18">
+        <h2> 18. Return Common watch numbers </h2>
+        <input type="text" id ="input1" placeholder="Enter your watch number.">
+        <input type="text" id ="input2" placeholder="Enter your watch number.">
+
+
+       <button onclick="  FindCommonNum()">  FindCommonNum</button>
+       <p id="Common"> show CommonNum </p>
+
+    </section>
+
+    <section class="sec19">
+        <h2> 19. Count Recurrent of numbers in Array </h2>
+        <input type="text" id ="inputVal" placeholder="Enter your number.">
+
+
+       <button onclick="  countRecu()">  FindRecurrent Count</button>
+       <p id="Count"> show Count </p>
+
+    </section>
+    <section class="sec20">
+        <h2> 20. where is the song </h2>
+        <input type="text" id ="SongName" placeholder="Enter nameof the song.">
+
+
+       <button onclick="  FindIndex()">  Findindex of the song</button>
+       <p id="indx"> song in: </p>
+
+    </section>
+
+    <section class="sec21">
+        <h2> 21.ordering an array </h2>
+       <button onclick="ascendingOrder()">   ascending order</button>
+       <p id="asc"> ordered array is : </p>
+
+    </section>
+    <section class="sec22">
+        <h2> 22. Convert string to array  </h2>
+        <input type="text" id ="MyWord" placeholder="Enter string.">
+
+
+       <button onclick="  StringToArray()">  Convert to array</button>
+       <p id="st"> words are : </p>
+
+    </section>
+    <section class="sec23">
+        <h2> 23. Convert charcters to string  </h2>
+
+       <button onclick=" charToString()">  Convert to string</button>
+       <p id="ch"> my string is : </p>
+
+    </section>
+
+    <section class="sec24">
+        <h2> 24. find length of  string  </h2>
+        <input type="text" id ="Mybio" placeholder="Enter string.">
+
+
+       <button onclick=" lengthOfString()">  find the length</button>
+       <p id="bi"> length is  : </p>
+
+    </section>
+     <section class="sec25">
+        <h2> 25. conver string to UpperCase </h2>
+        <input type="text" id ="title" placeholder="Enter string.">
+
+
+       <button onclick=" UpperString()">  convert to uppercase</button>
+       <p id="show"> string with uppercase is  : </p>
+
+    </section>
+     <section class="sec26">
+        <h2> 26. find length of  string  </h2>
+        <input type="text" id ="pro" placeholder="Enter string.">
+
+
+       <button onclick=" lowerString()">  Convert to lowercas</button>
+       <p id="showl"> lowercas string is  : </p>
+
+    </section>
+
+    <section class="sec27">
+        <h2> 27. Looking for word  </h2>
+        <textarea id="po" rows="4" cols="50" placeholder="Type your post here..."></textarea><br>
+       <button onclick=" searchInside()">  Looking for Religious word</button>
+       <p id="In"> word is : </p>
+
+    </section>
+    <section class="sec28">
+        <h2> 28.Remove white spaces  </h2>
+       <label for="username">Username:</label>
+       <input type="text" id="usrname" name="username" required>
+       <button onclick=" noSpaceString()"> Removing white spaces </button>
+       <p id="w"> word with no space is : </p>
+
+    </section>
+    <section class="sec29">
+        <h2> 29. Retrieve charcter from specific index </h2>
+        <input type="text" id ="txt" placeholder="Enter string.">
+       <button onclick=" Getcharcter()">  Get charcter</button>
+       <p id="re"> charcter is  : </p>
+
+    </section>
+    <section class="sec30">
+        <h2>30. check for starting of email address</h2>
+        
+        <input type="text" id="email" placeholder="Enter your email">
+        <button onclick="lookingSubstring()">Check</button>
+        <p id="s"></p>
+    </section>
+    <section class="sec31">
+        <h2>31. check the extension of the file name</h2>
+        
+        <input type="text" id="name" placeholder="Enter file name">
+        <button onclick="lookingSubstringEnd()">Check ends of filename</button>
+        <p id="s1"></p>
+    </section>
+    <section class="sec32">
+        <h2>32. check start of the string</h2>
+        <input type="text" id="ms" placeholder="Type any string here...">
+        <button onclick="subStr()">Extract First 3 Characters</button>
+        <p id="sst">Result will appear here...</p>
+
+    </section>
+    <section class="sec33">
+        <h2>33. CountDown Timer</h2>
+        <P id="countdown">10:00</P>
+    </section>
+    <section class="sec34">
+        <h2>34. Generate value Randmly</h2>
+        <input type="number" id="minvalue" placeholder="Type minmum value...">
+        <input type="number" id="maxvalue" placeholder="Type maximum value...">
+
+        <button onclick="GenerateRandomly()">Generate value Randmly</button>
+        <p id="Random">Result will appear here...</p>
+
+    </section>
+    <section class="sec35">
+        <h2>35. Convert number to string</h2>
+        <input type="number" id="age" placeholder="Type your age...">
+
+        <button onclick="convertToStr()">convert To String</button>
+        <p id="ma">your age in string is...</p>
+
+    </section>
+    <section class="sec36">
+        <h2>36. Convert string to number</h2>
+        <input type="txt" id="amount" placeholder="Type amount as string e.g. 45.67...">
+
+        <button onclick="convertToNum()">convert To Number</button>
+        <p id="am">your amount as a number is...</p>
+
+    </section>
+    <section class="sec37">
+        <h2>37. Show Current Date and Time</h2>
+
+        <button onclick="GetCurrentDateTime()">show Current Date&Time</button>
+        <p id="Date">Current Date is ...</p>
+        <p id="Time">Current Time is...</p>
+
+
+    </section>
+    <section class="sec38">
+        <h2>38. Get the day</h2>
+
+        <button onclick="GetDay()">show Retrieve the day</button>
+        <p id="Gday">The day is ...</p>
+
+    </section>
+    <section class="sec39">
+        <h2>39. Looking for product id</h2>
+        <input type="number" id="pid" placeholder="Enter the product Id">
+
+        <button onclick="CheckproductID()"> search</button>
+        <p id="si">The product is ...</p>
+
+    </section>
+    <section class="sec40">
+        <h2>40. Return length of array</h2>
+
+        <button onclick="lengthOfArray()"> compute length of Array</button>
+        <p id="le">The length is ...</p>
+
+    </section>
+
+
+
+    <script src="./JavaScript Exercises.js">    
+
+
+    </script>
+</body>
+
+
+</html>
